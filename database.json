@@ -1,0 +1,35 @@
+[
+  {
+    "Name": "Yash",
+    "Age": 20,
+    "Email": "yashdange123@gmail.com",
+    "AccountNo": "123xdr34567",
+    "Pin": 2314,
+    "Balance": 0
+  },
+  {
+    "Name": "\"Sarthak\"",
+    "Age": 24,
+    "Email": "sarthak123@gmail.com",
+    "AccountNo": "4uPTQUlo34b6",
+    "Pin": 8978,
+    "Balance": 4000
+  },
+  {
+    "Name": "Rohit Sharma",
+    "Age": 25,
+    "Email": "rohitsharma@gimail.com",
+    "AccountNo": "gC0g40oN3fTz",
+    "Pin": 1244,
+    "Balance": 0,
+    "CreatedDate": "2026-06-02 21:28:16"
+  },
+  {
+    "Name": "johan",
+    "Age": 25,
+    "Email": "johan@gmail.com",
+    "AccountNo": "VU735YZR7EKg",
+    "Pin": 1234,
+    "Balance": 0
+  }
+]
