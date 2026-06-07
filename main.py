@@ -55,7 +55,7 @@ class Bank:
         else:
             amount = int(input("Money :- "))
             userdata[0]['Balance']  += amount   
-            bank.__update()
+            Bank.__update()
             print("Blance added successfully")
 
     def withdrawing_money(self):
